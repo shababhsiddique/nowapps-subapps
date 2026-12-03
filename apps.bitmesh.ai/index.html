@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bitmesh: apps for iPhone, iPad and Apple Watch</title>
+<meta name="description" content="Bitmesh makes apps for iPhone, iPad and Apple Watch, including Novel AI, Sayso, DripRoom, Don't Touch, Easy Caption and FlexMeal.">
+<link rel="canonical" href="https://apps.bitmesh.ai/">
+<meta name="theme-color" content="#030a18">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bitmesh">
+<meta property="og:url" content="https://apps.bitmesh.ai/">
+<meta property="og:title" content="Bitmesh: apps for iPhone, iPad and Apple Watch">
+<meta property="og:description" content="Apps for writing, speaking, style, habits, money and the things you own.">
+<meta property="og:image" content="https://apps.bitmesh.ai/assets/img/apple-touch-icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://apps.bitmesh.ai/#org",
+      "name": "Bitmesh",
+      "url": "https://apps.bitmesh.ai/",
+      "logo": "https://apps.bitmesh.ai/assets/img/apple-touch-icon.png",
+      "email": "contact@bitmesh.ai",
+      "sameAs": ["https://apps.apple.com/us/developer/shabab-h-siddique/id1653368566", "https://bitmesh.ai/"]
+    },
+    {
+      "@type": "ItemList",
+      "name": "Apps by Bitmesh",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1,  "url": "https://apps.bitmesh.ai/flexmeal/",      "name": "FlexMeal" },
+        { "@type": "ListItem", "position": 2,  "url": "https://apps.bitmesh.ai/streakd/",       "name": "Streakd" },
+        { "@type": "ListItem", "position": 3,  "url": "https://apps.bitmesh.ai/product-guard/", "name": "Product Guard" },
+        { "@type": "ListItem", "position": 4,  "url": "https://apps.bitmesh.ai/sayso/",         "name": "Sayso" },
+        { "@type": "ListItem", "position": 5,  "url": "https://apps.bitmesh.ai/dont-touch/",    "name": "Don't Touch" },
+        { "@type": "ListItem", "position": 6,  "url": "https://apps.bitmesh.ai/driproom/",      "name": "DripRoom" },
+        { "@type": "ListItem", "position": 7,  "url": "https://apps.bitmesh.ai/easy-caption/",  "name": "Easy Caption" },
+        { "@type": "ListItem", "position": 8,  "url": "https://apps.bitmesh.ai/type-now/",      "name": "Type Now" },
+        { "@type": "ListItem", "position": 9,  "url": "https://apps.bitmesh.ai/novel-ai/",      "name": "Novel AI" },
+        { "@type": "ListItem", "position": 10, "url": "https://apps.bitmesh.ai/poem-writer/",   "name": "Poem Writer" },
+        { "@type": "ListItem", "position": 11, "url": "https://apps.bitmesh.ai/expense-now/",   "name": "Expense Now" },
+        { "@type": "ListItem", "position": 12, "url": "https://apps.bitmesh.ai/water-now/",     "name": "Water Now" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ partial: header (shared by every page) ============ -->
+<header class="nav" id="nav">
+  <div class="nav__bar wrap">
+    <a class="nav__brand" href="/" aria-label="Bitmesh home">
+      <img src="/assets/img/bitmesh-light.webp" width="268" height="66" alt="Bitmesh">
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <button class="nav__link nav__apps" type="button" aria-expanded="false" aria-controls="drawer">
+        Apps
+        <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+      <a class="nav__link" href="/#studio">Studio</a>
+      <a class="nav__link" href="/#contact">Contact</a>
+    </nav>
+    <a class="nav__store" href="https://apps.apple.com/us/developer/shabab-h-siddique/id1653368566" rel="noopener">
+      <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>
+      App Store
+    </a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="drawer">
+      <span class="vh">Menu</span><span class="nav__burger" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <div class="drawer" id="drawer" hidden>
+    <div class="drawer__inner wrap">
+      <p class="label">All apps, newest first</p>
+      <ul class="drawer__apps">
+        <li><a href="/flexmeal/"><img src="/assets/img/apps/flexmeal.webp" width="288" height="288" alt="" loading="lazy">FlexMeal</a></li>
+        <li><a href="/streakd/"><img src="/assets/img/apps/streakd.webp" width="288" height="288" alt="" loading="lazy">Streakd</a></li>
+        <li><a href="/product-guard/"><img src="/assets/img/apps/product-guard.webp" width="288" height="288" alt="" loading="lazy">Product Guard</a></li>
+        <li><a href="/sayso/"><img src="/assets/img/apps/sayso.webp" width="288" height="288" alt="" loading="lazy">Sayso</a></li>
+        <li><a href="/dont-touch/"><img src="/assets/img/apps/dont-touch.webp" width="288" height="288" alt="" loading="lazy">Don't Touch</a></li>
+        <li><a href="/driproom/"><img src="/assets/img/apps/driproom.webp" width="288" height="288" alt="" loading="lazy">DripRoom</a></li>
+        <li><a href="/easy-caption/"><img src="/assets/img/apps/easy-caption.webp" width="288" height="288" alt="" loading="lazy">Easy Caption</a></li>
+        <li><a href="/type-now/"><img src="/assets/img/apps/type-now.webp" width="288" height="288" alt="" loading="lazy">Type Now</a></li>
+        <li><a href="/novel-ai/"><img src="/assets/img/apps/novel-ai.webp" width="288" height="288" alt="" loading="lazy">Novel AI</a></li>
+        <li><a href="/poem-writer/"><img src="/assets/img/apps/poem-writer.webp" width="288" height="288" alt="" loading="lazy">Poem Writer</a></li>
+        <li><a href="/expense-now/"><img src="/assets/img/apps/expense-now.webp" width="288" height="288" alt="" loading="lazy">Expense Now</a></li>
+        <li><a href="/water-now/"><img src="/assets/img/apps/water-now.webp" width="288" height="288" alt="" loading="lazy">Water Now</a></li>
+      </ul>
+      <ul class="drawer__more">
+        <li><a href="/#studio">Studio</a></li>
+        <li><a href="/#contact">Contact</a></li>
+        <li><a href="https://apps.apple.com/us/developer/shabab-h-siddique/id1653368566" rel="noopener">Bitmesh on the App Store</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+<!-- ============ /partial: header ============ -->
+
+<main id="main">
+
+  <!-- Hero: the studio's home screen. Every icon on it is a Bitmesh app. -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__inner wrap">
+      <div class="hero__copy">
+        <p class="label">Bitmesh app studio</p>
+        <h1 class="hero__title" id="hero-title">Apps we use&nbsp;ourselves.</h1>
+        <p class="hero__lede">AI and everyday apps for iPhone, iPad and Apple&nbsp;Watch.</p>
+
+        <div class="peek" id="peek" aria-live="polite">
+          <div class="peek__idle">
+            <span class="peek__hand" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-.7a6 6 0 0 1-4.6-2.2L4.5 16a1.6 1.6 0 0 1 2.4-2L9 15.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <p><strong>Tap any app.</strong> Every screen is the real&nbsp;thing.</p>
+          </div>
+          <div class="peek__app" hidden>
+            <img class="peek__icon" src="" width="288" height="288" alt="">
+            <div class="peek__text">
+              <p class="peek__meta"><span data-f="category"></span> · <span data-f="released"></span></p>
+              <h2 class="peek__name" data-f="name"></h2>
+              <p class="peek__line" data-f="line"></p>
+            </div>
+            <div class="peek__actions">
+              <a class="btn btn--light" data-f="store" href="#" rel="noopener">View on the App Store</a>
+              <a class="btn btn--ghost" data-f="page" href="#">About this app</a>
+              <button class="btn btn--text" type="button" data-home>Home screen</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__device">
+        <div class="stage" id="stage">
+        <div class="stage__glow" aria-hidden="true"></div>
+        <div class="stage__shadow" aria-hidden="true"></div>
+        <div class="phone3d" id="phone3d">
+        <div class="phone3d__edge" id="edge" aria-hidden="true"></div>
+        <div class="phone phone--hero" id="homephone">
+          <div class="phone__screen">
+            <div class="home" id="home">
+              <div class="status" aria-hidden="true">
+                <span class="status__time">9:41</span>
+                <span class="status__icons">
+                  <svg width="17" height="11" viewBox="0 0 17 11"><rect x="0" y="7" width="3" height="4" rx="1" fill="currentColor"/><rect x="4.5" y="5" width="3" height="6" rx="1" fill="currentColor"/><rect x="9" y="2.5" width="3" height="8.5" rx="1" fill="currentColor"/><rect x="13.5" y="0" width="3" height="11" rx="1" fill="currentColor"/></svg>
+                  <svg width="24" height="11" viewBox="0 0 24 11"><rect x=".5" y=".5" width="20" height="10" rx="3" fill="none" stroke="currentColor" opacity=".5"/><rect x="2" y="2" width="15" height="7" rx="1.6" fill="currentColor"/><rect x="21.5" y="3.5" width="1.6" height="4" rx=".8" fill="currentColor" opacity=".5"/></svg>
+                </span>
+              </div>
+
+              <button class="widget" type="button" data-app="flexmeal">
+                <span class="widget__label">Newest from Bitmesh</span>
+                <span class="widget__row">
+                  <img src="/assets/img/apps/flexmeal.webp" width="288" height="288" alt="">
+                  <span>
+                    <span class="widget__name">FlexMeal</span>
+                    <span class="widget__sub">Out now · Nov 2026</span>
+                  </span>
+                </span>
+              </button>
+
+              <ul class="springboard" aria-label="Bitmesh apps">
+                <li><button type="button" data-app="streakd"><img src="/assets/img/apps/streakd.webp" width="288" height="288" alt=""><span>Streakd</span></button></li>
+                <li><button type="button" data-app="product-guard"><img src="/assets/img/apps/product-guard.webp" width="288" height="288" alt=""><span>Product Guard</span></button></li>
+                <li><button type="button" data-app="easy-caption"><img src="/assets/img/apps/easy-caption.webp" width="288" height="288" alt=""><span>Easy Caption</span></button></li>
+                <li><button type="button" data-app="type-now"><img src="/assets/img/apps/type-now.webp" width="288" height="288" alt=""><span>Type Now</span></button></li>
+                <li><button type="button" data-app="poem-writer"><img src="/assets/img/apps/poem-writer.webp" width="288" height="288" alt=""><span>Poem Writer</span></button></li>
+                <li><button type="button" data-app="expense-now"><img src="/assets/img/apps/expense-now.webp" width="288" height="288" alt=""><span>Expense Now</span></button></li>
+                <li><button type="button" data-app="water-now"><img src="/assets/img/apps/water-now.webp" width="288" height="288" alt=""><span>Water Now</span></button></li>
+                <li><button type="button" data-app="flexmeal"><img src="/assets/img/apps/flexmeal.webp" width="288" height="288" alt=""><span>FlexMeal</span></button></li>
+              </ul>
+
+              <button class="widget widget--read" type="button" data-app="novel-ai">
+                <img class="widget__cover" src="/assets/img/shots/novel-ai-cover-poppy.webp" width="240" height="240" alt="">
+                <span>
+                  <span class="widget__label">Novel AI · Keep reading</span>
+                  <span class="widget__name">Poppy and the Sleepy Moon</span>
+                  <span class="widget__sub">357 words · 2 min read</span>
+                </span>
+              </button>
+
+              <div class="dots" aria-hidden="true"><i></i><i></i></div>
+
+              <ul class="dock" aria-label="Dock">
+                <li><button type="button" data-app="novel-ai"><img src="/assets/img/apps/novel-ai.webp" width="288" height="288" alt=""><span class="vh">Novel AI</span></button></li>
+                <li><button type="button" data-app="sayso"><img src="/assets/img/apps/sayso.webp" width="288" height="288" alt=""><span class="vh">Sayso</span></button></li>
+                <li><button type="button" data-app="driproom"><img src="/assets/img/apps/driproom.webp" width="288" height="288" alt=""><span class="vh">DripRoom</span></button></li>
+                <li><button type="button" data-app="dont-touch"><img src="/assets/img/apps/dont-touch.webp" width="288" height="288" alt=""><span class="vh">Don't Touch</span></button></li>
+              </ul>
+            </div>
+
+            <div class="open" id="open" hidden>
+              <div class="open__track" id="track"></div>
+              <div class="open__dots" id="pagedots" aria-hidden="true"></div>
+              <button class="open__nav open__nav--prev" type="button" data-page="-1"><span class="vh">Previous screen</span></button>
+              <button class="open__nav open__nav--next" type="button" data-page="1"><span class="vh">Next screen</span></button>
+              <button class="open__home" type="button" data-home><span class="vh">Back to the home screen</span></button>
+            </div>
+            <span class="touch" id="touch" aria-hidden="true"></span>
+          </div>
+          <span class="phone__glare" aria-hidden="true"></span>
+        </div><!-- /phone -->
+        </div><!-- /phone3d -->
+        </div><!-- /stage -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Inside the apps: real screens, on devices -->
+  <section class="inside" id="inside" aria-labelledby="inside-title">
+    <div class="wrap">
+      <header class="head">
+        <h2 class="head__title" id="inside-title" data-reveal="wipe">Inside the apps</h2>
+        <p class="head__lede" data-reveal>No mock-ups. These are the apps as you'd see them today.</p>
+      </header>
+
+      <article data-reveal class="show show--wide">
+        <div class="show__stage show__stage--trio" aria-hidden="true">
+          <div class="phone phone--tilt-l"><div class="phone__screen"><img src="/assets/img/shots/dont-touch-pocket.webp" width="600" height="1301" alt="" loading="lazy"></div></div>
+          <div class="phone phone--front"><div class="phone__screen"><img src="/assets/img/shots/dont-touch-armed.webp" width="600" height="1301" alt="" loading="lazy"></div></div>
+          <div class="phone phone--tilt-r"><div class="phone__screen"><img src="/assets/img/shots/dont-touch-modes.webp" width="600" height="1301" alt="" loading="lazy"></div></div>
+        </div>
+        <div class="show__copy">
+          <img class="show__icon" src="/assets/img/apps/dont-touch.webp" width="288" height="288" alt="" loading="lazy">
+          <h3 class="show__name">Don't Touch</h3>
+          <p class="show__line">Leave your phone on the table and walk away. If anyone picks it up, slips it out of your pocket or pulls the charger, it lets the whole room know.</p>
+          <dl class="facts">
+            <div><dt>Works on</dt><dd>iPhone, iPad, Apple Watch</dd></div>
+            <div><dt>Category</dt><dd>Utilities</dd></div>
+          </dl>
+          <p class="show__links">
+            <a class="btn btn--light" href="https://apps.apple.com/us/app/dont-touch-phone-alarm/id6783889805" rel="noopener">View on the App Store</a>
+            <a class="btn btn--ghost" href="/dont-touch/">About Don't Touch</a>
+          </p>
+        </div>
+      </article>
+
+      <article data-reveal class="show show--wide show--flip">
+        <div class="show__stage show__stage--pair" aria-hidden="true">
+          <div class="phone phone--back"><div class="phone__screen"><img src="/assets/img/shots/novel-ai-reader-light.webp" width="360" height="782" alt="" loading="lazy"></div></div>
+          <div class="phone phone--front"><div class="phone__screen"><img src="/assets/img/shots/novel-ai-reader-dark.webp" width="600" height="1304" alt="" loading="lazy"></div></div>
+        </div>
+        <div class="show__copy">
+          <img class="show__icon" src="/assets/img/apps/novel-ai.webp" width="288" height="288" alt="" loading="lazy">
+          <h3 class="show__name">Novel AI</h3>
+          <p class="show__line">Start with one line of an idea. Novel AI plans the chapters, writes them with you, and gives you a proper reader to curl up with at the end.</p>
+          <dl class="facts">
+            <div><dt>Works on</dt><dd>iPhone, iPad</dd></div>
+            <div><dt>Category</dt><dd>Books</dd></div>
+          </dl>
+          <p class="show__links">
+            <a class="btn btn--light" href="https://apps.apple.com/us/app/novel-ai-ai-book-generator/id6756558328" rel="noopener">View on the App Store</a>
+            <a class="btn btn--ghost" href="/novel-ai/">About Novel AI</a>
+          </p>
+        </div>
+      </article>
+
+      <div class="show-pair">
+        <article data-reveal class="show show--half">
+          <div class="show__stage show__stage--solo" aria-hidden="true">
+            <div class="phone phone--front"><div class="phone__screen"><img src="/assets/img/shots/driproom-tryon.webp" width="600" height="1229" alt="" loading="lazy"></div></div>
+          </div>
+          <div class="show__copy">
+            <img class="show__icon" src="/assets/img/apps/driproom.webp" width="288" height="288" alt="" loading="lazy">
+            <h3 class="show__name">DripRoom</h3>
+            <p class="show__line">See how an outfit looks on you before you spend a penny on it.</p>
+            <p class="show__links">
+              <a class="btn btn--light" href="https://apps.apple.com/us/app/driproom-ai-outfit-try-on/id6762542615" rel="noopener">App Store</a>
+              <a class="btn btn--ghost" href="/driproom/">About DripRoom</a>
+            </p>
+          </div>
+        </article>
+        <article data-reveal class="show show--half">
+          <div class="show__stage show__stage--solo" aria-hidden="true">
+            <div class="phone phone--front"><div class="phone__screen"><img src="/assets/img/shots/easy-caption-store.webp" width="600" height="1067" alt="" loading="lazy"></div></div>
+          </div>
+          <div class="show__copy">
+            <img class="show__icon" src="/assets/img/apps/easy-caption.webp" width="288" height="288" alt="" loading="lazy">
+            <h3 class="show__name">Easy Caption</h3>
+            <p class="show__line">Captions that land on the right word at the right moment, in over 100 languages.</p>
+            <p class="show__links">
+              <a class="btn btn--light" href="https://apps.apple.com/us/app/easy-caption-speech-to-text/id6762548669" rel="noopener">App Store</a>
+              <a class="btn btn--ghost" href="/easy-caption/">About Easy Caption</a>
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- All apps: the full catalogue, newest first -->
+  <section class="catalog" id="apps" aria-labelledby="apps-title">
+    <div class="wrap">
+      <header class="head">
+        <h2 class="head__title" id="apps-title" data-reveal="wipe">All apps</h2>
+        <p class="head__lede" data-reveal>Newest first. Every one is free to download.</p>
+      </header>
+
+      <div class="rows" role="list">
+        <div class="rows__head" aria-hidden="true">
+          <span></span><span>App</span><span>Category</span><span>Works on</span><span>Released</span><span></span>
+        </div>
+
+        <article class="row" role="listitem" data-reveal>
+          <img class="row__icon" src="/assets/img/apps/flexmeal.webp" width="288" height="288" alt="" loading="lazy">
+          <div class="row__main"><h3 class="row__name"><a href="/flexmeal/">FlexMeal</a></h3><p class="row__line">Snap your meal, log the treat, and see what it takes to burn it off. No guilt.</p></div>
+          <p class="row__cat">Health and fitness</p><p class="row__works">iPhone, iPad</p><p class="row__date">Nov 2026</p>
+          <a class="row__store" href="https://apps.apple.com/us/app/cheat-day-tracker-flexmeal/id6825465618" rel="noopener">App Store<span class="vh"> page for FlexMeal</span> <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="row" role="listitem" data-reveal>
+          <img class="row__icon" src="/assets/img/apps/streakd.webp" width="288" height="288" alt="" loading="lazy">
+          <div class="row__main"><h3 class="row__name"><a href="/streakd/">Streakd</a></h3><p class="row__line">Build habits that stick. Your tree grows when you show up, and an AI coach spots patterns you'd miss.</p></div>
+          <p class="row__cat">Health and fitness</p><p class="row__works">iPhone, iPad</p><p class="row__date">Oct 2026</p>
+          <a class="row__store" href="https://apps.apple.com/us/app/streakd-ai-habit-tracker/id6794830699" rel="noopener">App Store<span class="vh"> page for Streakd</span> <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="row" role="listitem" data-reveal>
+          <img class="row__icon" src="/assets/img/apps/product-guard.webp" width="288" height="288" alt="" loading="lazy">
+          <div class="row__main"><h3 class="row__name"><a href="/product-guard/">Product Guard</a></h3><p class="row__line">Keep every receipt and warranty in one place, and get a heads-up before the cover runs out.</p></div>
+          <p class="row__cat">Utilities</p><p class="row__works">iPhone, iPad</p><p class="row__date">Sep 2026</p>
+          <a class="row__store" href="https://apps.apple.com/us/app/product-guard-warranty-tracker/id6798172392" rel="noopener">App Store<span class="vh"> page for Product Guard</span> <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="row" role="listitem" data-reveal>
+          <img class="row__icon" src="/assets/img/apps/sayso.webp" width="288" height="288" alt="" loading="lazy">
+          <div class="row__main"><h3 class="row__name"><a href="/sayso/">Sayso</a></h3><p class="row__line">Hand someone one of your AirPods and just talk. You each hear the other in your own language, even offline.</p></div>
+          <p class="row__cat">Travel</p><p class="row__works">iPhone, iPad</p><p class="row__date">Aug 2026</p>
+          <a class="row__store" href="https://apps.apple.com/us/app/live-translator-sayso-ai/id6789274164" rel="noopener">App Store<span class="vh"> page for Sayso</span> <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="row" role="listitem" data-reveal>
+          <img class="row__icon" src="/assets/img/apps/dont-touch.webp" width="288" height="288" alt="" loading="lazy">
+          <div class="row__main"><h3 class="row__name"><a href="/dont-touch/">Don't Touch</a></h3><p class="row__line">An alarm for your phone. It goes off when someone picks it up, and if you've lost it, clap.</p></div>
+          <p class="row__cat">Utilities</p><p class="row__works">iPhone, iPad, Apple Watch</p><p class="row__date">Jul 2026</p>
+          <a class="row__store" href="https://apps.apple.com/us/app/dont-touch-phone-alarm/id6783889805" rel="noopener">App Store<span class="vh"> page for Don't Touch</span> <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="row" role="listitem" data-reveal>
+          <img class="row__icon" src="/assets/img/apps/driproom.webp" width="288" height="288" alt="" loading="lazy">
+          <div class="row__main"><h3 class="row__name"><a href="/driproom/">DripRoom</a></h3><p class="row__line">Try outfits on a photo of yourself before you buy them.</p></div>
+          <p class="row__cat">Lifestyle</p><p class="row__works">iPhone, iPad</p><p class="row__date">Jun 2026</p>
+          <a class="row__store" href="https://apps.apple.com/us/app/driproom-ai-outfit-try-on/id6762542615" rel="noopener">App Store<span class="vh"> page for DripRoom</span> <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="row" role="listitem" data-reveal>
+          <img class="row__icon" src="/assets/img/apps/easy-caption.webp" width="288" height="288" alt="" loading="lazy">
+          <div class="row__main"><h3 class="row__name"><a href="/easy-caption/">Easy Caption</a></h3><p class="row__line">Auto captions and subtitles for your videos, timed word by word, in over 100 languages.</p></div>
+          <p class="row__cat">Photo and video</p><p class="row__works">iPhone, iPad</p><p class="row__date">May 2026</p>
+          <a class="row__store" href="https://apps.apple.com/us/app/easy-caption-speech-to-text/id6762548669" rel="noopener">App Store<span class="vh"> page for Easy Caption</span> <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="row" role="listitem" data-reveal>
+          <img class="row__icon" src="/assets/img/apps/type-now.webp" width="288" height="288" alt="" loading="lazy">
+          <div class="row__main"><h3 class="row__name"><a href="/type-now/">Type Now</a></h3><p class="row__line">A keyboard that fixes your grammar, softens your tone and translates, in whatever app you're typing in.</p></div>
+          <p class="row__cat">Productivity</p><p class="row__works">iPhone, iPad</p><p class="row__date">Mar 2026</p>
+          <a class="row__store" href="https://apps.apple.com/us/app/transcription-type-now-ai/id6756789249" rel="noopener">App Store<span class="vh"> page for Type Now</span> <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="row" role="listitem" data-reveal>
+          <img class="row__icon" src="/assets/img/apps/novel-ai.webp" width="288" height="288" alt="" loading="lazy">
+          <div class="row__main"><h3 class="row__name"><a href="/novel-ai/">Novel AI</a></h3><p class="row__line">Turn an idea into a whole book, chapter by chapter, then read it or play it as an interactive story.</p></div>
+          <p class="row__cat">Books</p><p class="row__works">iPhone, iPad</p><p class="row__date">Jan 2026</p>
+          <a class="row__store" href="https://apps.apple.com/us/app/novel-ai-ai-book-generator/id6756558328" rel="noopener">App Store<span class="vh"> page for Novel AI</span> <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="row" role="listitem" data-reveal>
+          <img class="row__icon" src="/assets/img/apps/poem-writer.webp" width="288" height="288" alt="" loading="lazy">
+          <div class="row__main"><h3 class="row__name"><a href="/poem-writer/">Poem Writer</a></h3><p class="row__line">Haiku, sonnets, love notes. Pick a form and a tone, and get a poem worth sending.</p></div>
+          <p class="row__cat">Productivity</p><p class="row__works">iPhone, iPad</p><p class="row__date">Dec 2025</p>
+          <a class="row__store" href="https://apps.apple.com/us/app/poem-writer-ai-poetry-writing/id6754861385" rel="noopener">App Store<span class="vh"> page for Poem Writer</span> <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="row" role="listitem" data-reveal>
+          <img class="row__icon" src="/assets/img/apps/expense-now.webp" width="288" height="288" alt="" loading="lazy">
+          <div class="row__main"><h3 class="row__name"><a href="/expense-now/">Expense Now</a></h3><p class="row__line">Know where your money goes. Spending, budgets and bills, across wallets and currencies.</p></div>
+          <p class="row__cat">Finance</p><p class="row__works">iPhone, iPad</p><p class="row__date">Dec 2023</p>
+          <a class="row__store" href="https://apps.apple.com/us/app/expense-now-money-organizer/id1672723495" rel="noopener">App Store<span class="vh"> page for Expense Now</span> <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="row" role="listitem" data-reveal>
+          <img class="row__icon" src="/assets/img/apps/water-now.webp" width="288" height="288" alt="" loading="lazy">
+          <div class="row__main"><h3 class="row__name"><a href="/water-now/">Water Now</a></h3><p class="row__line">Drink more water without thinking about it. Log a glass in one tap, even from your watch.</p></div>
+          <p class="row__cat">Health and fitness</p><p class="row__works">iPhone, iPad, Apple Watch</p><p class="row__date">Feb 2023</p>
+          <a class="row__store" href="https://apps.apple.com/us/app/water-tracker-water-now/id6444253456" rel="noopener">App Store<span class="vh"> page for Water Now</span> <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Studio + contact -->
+  <section class="studio" id="studio" aria-labelledby="studio-title">
+    <div class="wrap studio__grid">
+      <div class="studio__about">
+        <h2 class="head__title" id="studio-title" data-reveal="wipe">Studio</h2>
+        <p class="studio__text" data-reveal>We're a small studio, and every app here is ours from start to finish. We design it, build it, keep it running after launch, and read every support email ourselves.</p>
+        <dl class="facts facts--studio" data-reveal>
+          <div><dt>Releases</dt><dd>New apps all year</dd></div>
+          <div><dt>First release</dt><dd>Feb 2023</dd></div>
+          <div><dt>Devices</dt><dd>iPhone, iPad, Apple Watch</dd></div>
+        </dl>
+      </div>
+
+      <div class="contact" id="contact" data-reveal="lift">
+        <h2 class="label" id="contact-title">Get in touch</h2>
+        <a class="contact__mail" href="mailto:contact@bitmesh.ai">contact@bitmesh.ai</a>
+        <p class="contact__note">Found a bug, need a refund, or want to work together? Tell us which app and which device you're on, and a real person will write back.</p>
+        <a class="btn btn--light" href="mailto:contact@bitmesh.ai">Email us</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ partial: footer (shared by every page) ============ -->
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <img src="/assets/img/bitmesh-light.webp" width="268" height="66" alt="Bitmesh" loading="lazy">
+      <p>Apps for iPhone, iPad and Apple Watch.</p>
+    </div>
+    <nav class="foot__col" aria-label="Apps">
+      <p class="label">Apps</p>
+      <ul class="foot__apps">
+        <li><a href="/flexmeal/">FlexMeal</a></li>
+        <li><a href="/streakd/">Streakd</a></li>
+        <li><a href="/product-guard/">Product Guard</a></li>
+        <li><a href="/sayso/">Sayso</a></li>
+        <li><a href="/dont-touch/">Don't Touch</a></li>
+        <li><a href="/driproom/">DripRoom</a></li>
+        <li><a href="/easy-caption/">Easy Caption</a></li>
+        <li><a href="/type-now/">Type Now</a></li>
+        <li><a href="/novel-ai/">Novel AI</a></li>
+        <li><a href="/poem-writer/">Poem Writer</a></li>
+        <li><a href="/expense-now/">Expense Now</a></li>
+        <li><a href="/water-now/">Water Now</a></li>
+      </ul>
+    </nav>
+    <nav class="foot__col" aria-label="Bitmesh">
+      <p class="label">Bitmesh</p>
+      <ul>
+        <li><a href="/#studio">Studio</a></li>
+        <li><a href="/#contact">Contact</a></li>
+        <li><a href="https://apps.apple.com/us/developer/shabab-h-siddique/id1653368566" rel="noopener">App Store developer page</a></li>
+        <li><a href="https://bitmesh.ai/">bitmesh.ai</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap foot__base">
+    <span>© 2026 Bitmesh</span>
+    <span>Each app's privacy policy and terms are on its own page.</span>
+  </div>
+</footer>
+<!-- ============ /partial: footer ============ -->
+
+<script type="application/json" id="app-data">
+{
+ "flexmeal": {
+  "name": "FlexMeal",
+  "line": "Snap your meal, log the treat, and see what it takes to burn it off. No guilt.",
+  "category": "Health and fitness",
+  "released": "Nov 2026",
+  "store": "https://apps.apple.com/us/app/cheat-day-tracker-flexmeal/id6825465618",
+  "screens": [
+   {
+    "src": "/assets/img/screens/flexmeal-1.webp",
+    "top": "#fff4e6",
+    "bottom": "#e6e7e7",
+    "tone": "light",
+    "r": 2.043
+   },
+   {
+    "src": "/assets/img/screens/flexmeal-2.webp",
+    "top": "#f5f5f5",
+    "bottom": "#e6e7e7",
+    "tone": "light",
+    "r": 2.043
+   }
+  ]
+ },
+ "streakd": {
+  "name": "Streakd",
+  "line": "Build habits that stick. Your tree grows when you show up, and an AI coach spots patterns you'd miss.",
+  "category": "Health and fitness",
+  "released": "Oct 2026",
+  "store": "https://apps.apple.com/us/app/streakd-ai-habit-tracker/id6794830699",
+  "screens": [
+   {
+    "src": "/assets/img/screens/streakd-1.webp",
+    "top": "#d1e7fb",
+    "bottom": "#c3dee0",
+    "tone": "light",
+    "r": 1.891
+   },
+   {
+    "src": "/assets/img/screens/streakd-2.webp",
+    "top": "#dbf0f3",
+    "bottom": "#dae6eb",
+    "tone": "light",
+    "r": 1.941
+   },
+   {
+    "src": "/assets/img/screens/streakd-3.webp",
+    "top": "#d4edf1",
+    "bottom": "#d4d6cf",
+    "tone": "light",
+    "r": 1.941
+   },
+   {
+    "src": "/assets/img/screens/streakd-4.webp",
+    "top": "#d4eef2",
+    "bottom": "#d3e4e7",
+    "tone": "light",
+    "r": 1.941
+   }
+  ]
+ },
+ "product-guard": {
+  "name": "Product Guard",
+  "line": "Keep every receipt and warranty in one place, and get a heads-up before the cover runs out.",
+  "category": "Utilities",
+  "released": "Sep 2026",
+  "store": "https://apps.apple.com/us/app/product-guard-warranty-tracker/id6798172392",
+  "screens": [
+   {
+    "src": "/assets/img/screens/product-guard-1.webp",
+    "top": "#f6f8fa",
+    "bottom": "#e5e3f9",
+    "tone": "light",
+    "r": 1.915
+   },
+   {
+    "src": "/assets/img/screens/product-guard-2.webp",
+    "top": "#f2f4f7",
+    "bottom": "#f6f8fc",
+    "tone": "light",
+    "r": 1.778
+   }
+  ]
+ },
+ "sayso": {
+  "name": "Sayso",
+  "line": "Hand someone one of your AirPods and just talk. You each hear the other in your own language, even offline.",
+  "category": "Travel",
+  "released": "Aug 2026",
+  "store": "https://apps.apple.com/us/app/live-translator-sayso-ai/id6789274164",
+  "screens": [
+   {
+    "src": "/assets/img/screens/sayso-1.webp",
+    "top": "#f3f5f9",
+    "bottom": "#e7e7e7",
+    "tone": "light",
+    "r": 2.044
+   },
+   {
+    "src": "/assets/img/screens/sayso-2.webp",
+    "top": "#f9f9fb",
+    "bottom": "#dee0e3",
+    "tone": "light",
+    "r": 2.044
+   },
+   {
+    "src": "/assets/img/screens/sayso-3.webp",
+    "top": "#eff3f7",
+    "bottom": "#e7e7e7",
+    "tone": "light",
+    "r": 2.044
+   },
+   {
+    "src": "/assets/img/screens/sayso-4.webp",
+    "top": "#54341a",
+    "bottom": "#5b4b47",
+    "tone": "dark",
+    "r": 1.472
+   }
+  ]
+ },
+ "dont-touch": {
+  "name": "Don't Touch",
+  "line": "An alarm for your phone. It goes off when someone picks it up, and if you've lost it, clap.",
+  "category": "Utilities",
+  "released": "Jul 2026",
+  "store": "https://apps.apple.com/us/app/dont-touch-phone-alarm/id6783889805",
+  "screens": [
+   {
+    "src": "/assets/img/screens/dont-touch-1.webp",
+    "top": "#f8f7f1",
+    "bottom": "#f7f6f0",
+    "tone": "light",
+    "r": 2.039
+   },
+   {
+    "src": "/assets/img/screens/dont-touch-2.webp",
+    "top": "#f8f7f1",
+    "bottom": "#f7f6f0",
+    "tone": "light",
+    "r": 2.039
+   },
+   {
+    "src": "/assets/img/screens/dont-touch-3.webp",
+    "top": "#f8f7f1",
+    "bottom": "#f4f3ee",
+    "tone": "light",
+    "r": 2.039
+   }
+  ]
+ },
+ "driproom": {
+  "name": "DripRoom",
+  "line": "Try outfits on a photo of yourself before you buy them.",
+  "category": "Lifestyle",
+  "released": "Jun 2026",
+  "store": "https://apps.apple.com/us/app/driproom-ai-outfit-try-on/id6762542615",
+  "screens": [
+   {
+    "src": "/assets/img/screens/driproom-1.webp",
+    "top": "#ffffff",
+    "bottom": "#d09e9a",
+    "tone": "light",
+    "r": 2.043
+   },
+   {
+    "src": "/assets/img/screens/driproom-2.webp",
+    "top": "#f8f6fb",
+    "bottom": "#bcbfc5",
+    "tone": "light",
+    "r": 2.043
+   },
+   {
+    "src": "/assets/img/screens/driproom-3.webp",
+    "top": "#faf9fc",
+    "bottom": "#e6e6e6",
+    "tone": "light",
+    "r": 2.043
+   },
+   {
+    "src": "/assets/img/screens/driproom-4.webp",
+    "top": "#f7f3fc",
+    "bottom": "#dedede",
+    "tone": "light",
+    "r": 2.039
+   }
+  ]
+ },
+ "easy-caption": {
+  "name": "Easy Caption",
+  "line": "Auto captions and subtitles for your videos, timed word by word, in over 100 languages.",
+  "category": "Photo and video",
+  "released": "May 2026",
+  "store": "https://apps.apple.com/us/app/easy-caption-speech-to-text/id6762548669",
+  "screens": [
+   {
+    "src": "/assets/img/screens/easy-caption-1.webp",
+    "top": "#18154e",
+    "bottom": "#101214",
+    "tone": "dark",
+    "r": 1.78
+   },
+   {
+    "src": "/assets/img/screens/easy-caption-2.webp",
+    "top": "#000000",
+    "bottom": "#000000",
+    "tone": "dark",
+    "r": 1.778
+   }
+  ]
+ },
+ "type-now": {
+  "name": "Type Now",
+  "line": "A keyboard that fixes your grammar, softens your tone and translates, in whatever app you're typing in.",
+  "category": "Productivity",
+  "released": "Mar 2026",
+  "store": "https://apps.apple.com/us/app/transcription-type-now-ai/id6756789249",
+  "screens": [
+   {
+    "src": "/assets/img/screens/type-now-1.webp",
+    "top": "#d4c8fd",
+    "bottom": "#e6d5e7",
+    "tone": "light",
+    "r": 1.981
+   },
+   {
+    "src": "/assets/img/screens/type-now-2.webp",
+    "top": "#d5c9fd",
+    "bottom": "#f3f3f4",
+    "tone": "light",
+    "r": 1.963
+   },
+   {
+    "src": "/assets/img/screens/type-now-3.webp",
+    "top": "#d4c8fe",
+    "bottom": "#e6d4e6",
+    "tone": "light",
+    "r": 1.981
+   }
+  ]
+ },
+ "novel-ai": {
+  "name": "Novel AI",
+  "line": "Turn an idea into a whole book, chapter by chapter, then read it or play it as an interactive story.",
+  "category": "Books",
+  "released": "Jan 2026",
+  "store": "https://apps.apple.com/us/app/novel-ai-ai-book-generator/id6756558328",
+  "screens": [
+   {
+    "src": "/assets/img/screens/novel-ai-1.webp",
+    "top": "#161618",
+    "bottom": "#161618",
+    "tone": "dark",
+    "r": 2.043
+   },
+   {
+    "src": "/assets/img/screens/novel-ai-2.webp",
+    "top": "#505052",
+    "bottom": "#323232",
+    "tone": "dark",
+    "r": 2.046
+   },
+   {
+    "src": "/assets/img/screens/novel-ai-3.webp",
+    "top": "#2e2e2f",
+    "bottom": "#323232",
+    "tone": "dark",
+    "r": 2.046
+   }
+  ]
+ },
+ "poem-writer": {
+  "name": "Poem Writer",
+  "line": "Haiku, sonnets, love notes. Pick a form and a tone, and get a poem worth sending.",
+  "category": "Productivity",
+  "released": "Dec 2025",
+  "store": "https://apps.apple.com/us/app/poem-writer-ai-poetry-writing/id6754861385",
+  "screens": [
+   {
+    "src": "/assets/img/screens/poem-writer-1.webp",
+    "top": "#f9f5f0",
+    "bottom": "#e0dcd8",
+    "tone": "light",
+    "r": 2.043
+   },
+   {
+    "src": "/assets/img/screens/poem-writer-2.webp",
+    "top": "#f9f5f0",
+    "bottom": "#edeae5",
+    "tone": "light",
+    "r": 2.017
+   },
+   {
+    "src": "/assets/img/screens/poem-writer-3.webp",
+    "top": "#faf6f1",
+    "bottom": "#f5f1f3",
+    "tone": "light",
+    "r": 1.967
+   },
+   {
+    "src": "/assets/img/screens/poem-writer-4.webp",
+    "top": "#f9f5f0",
+    "bottom": "#e0dcd8",
+    "tone": "light",
+    "r": 2.046
+   }
+  ]
+ },
+ "expense-now": {
+  "name": "Expense Now",
+  "line": "Know where your money goes. Spending, budgets and bills, across wallets and currencies.",
+  "category": "Finance",
+  "released": "Dec 2023",
+  "store": "https://apps.apple.com/us/app/expense-now-money-organizer/id1672723495",
+  "screens": [
+   {
+    "src": "/assets/img/screens/expense-now-1.webp",
+    "top": "#15242e",
+    "bottom": "#1a262f",
+    "tone": "dark",
+    "r": 1.943
+   },
+   {
+    "src": "/assets/img/screens/expense-now-2.webp",
+    "top": "#1c1c1e",
+    "bottom": "#010101",
+    "tone": "dark",
+    "r": 2.031
+   },
+   {
+    "src": "/assets/img/screens/expense-now-3.webp",
+    "top": "#1c1f23",
+    "bottom": "#2c2f34",
+    "tone": "dark",
+    "r": 1.859
+   },
+   {
+    "src": "/assets/img/screens/expense-now-4.webp",
+    "top": "#1c1c1e",
+    "bottom": "#010101",
+    "tone": "dark",
+    "r": 2.031
+   }
+  ]
+ },
+ "water-now": {
+  "name": "Water Now",
+  "line": "Drink more water without thinking about it. Log a glass in one tap, even from your watch.",
+  "category": "Health and fitness",
+  "released": "Feb 2023",
+  "store": "https://apps.apple.com/us/app/water-tracker-water-now/id6444253456",
+  "screens": [
+   {
+    "src": "/assets/img/screens/water-now-1.webp",
+    "top": "#5097f6",
+    "bottom": "#4b89dd",
+    "tone": "light",
+    "r": 2.074
+   },
+   {
+    "src": "/assets/img/screens/water-now-2.webp",
+    "top": "#f8d4ce",
+    "bottom": "#932c2d",
+    "tone": "light",
+    "r": 1.807
+   },
+   {
+    "src": "/assets/img/screens/water-now-3.webp",
+    "top": "#f7f9fc",
+    "bottom": "#e6e6e6",
+    "tone": "light",
+    "r": 2.076
+   },
+   {
+    "src": "/assets/img/screens/water-now-4.webp",
+    "top": "#f4f6fa",
+    "bottom": "#c9d3cf",
+    "tone": "light",
+    "r": 2.076
+   }
+  ]
+ }
+}
+</script>
+<script src="/assets/js/site.js?v=2" defer></script>
+</body>
+</html>
